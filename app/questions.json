@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "Walk me through how you decided UX design was the path for you. What pulled you in?",
+    "tip": "Open with the pivot moment — the product, project, or interaction that flipped the switch. Then connect a through-line from your past work to user research, empathy, or problem-solving. UX is described as both analytical (logic, data, psychology) and creative (visuals, layout, empathy) — show that you live at that intersection.",
+    "category": "transition-story"
+  },
+  {
+    "id": 2,
+    "question": "Your background isn't traditional UX. Convince me your past work makes you a stronger candidate, not a weaker one.",
+    "tip": "Name the transferable skill specifically — interview synthesis, stakeholder management, presenting under pressure, working with constraints — and show it operating on a UX surface. Great UX talent is described as 'strategic problem solvers,' not just creatives. Lean on that.",
+    "category": "transition-story"
+  },
+  {
+    "id": 3,
+    "question": "Walk me through your user research process end-to-end on a recent project. What did you do, what did you find, and what did you change because of it?",
+    "tip": "Structure as Discovery → Synthesis → Decision (the 'Why' and 'Who' phases of the Double Diamond). Name your methods: interviews, surveys, observation. Show how you turned complex data from research into actionable insights. If you have a quote, a frustration pattern, or a number that drove a design call, lead with it.",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "Tell me about a time you organized messy, sprawling information into something users could navigate. How did you do it?",
+    "tip": "This is an Information Architecture question. Walk me through your process — open, closed, or hybrid card sort? Sitemap? Content audit? Show how the structure was tested against real user mental models, not just internal logic. Bonus points for naming the tradeoffs you weighed.",
+    "category": "strengths"
+  },
+  {
+    "id": 5,
+    "question": "Walk me through how you go from a fuzzy problem to a high-fidelity prototype. Where do you start, and how do you know when to level up the fidelity?",
+    "tip": "Take me from pen-and-paper sketches to low-fi wireframes to a clickable prototype. Be specific about WHY each fidelity level exists: structure first, then interaction, then visual polish. Mention the tools you reach for — Figma for most things, Protopie or Principle for complex micro-interactions.",
+    "category": "strengths"
+  },
+  {
+    "id": 6,
+    "question": "Microcopy is small but mighty. Tell me about a piece of UX writing you crafted that meaningfully changed user behavior.",
+    "tip": "Pick a moment — an empty state ('You have no messages yet'), a friction-reducer ('No credit card required'), a security reassurance ('We will never spam you'). Walk me through your thinking, what you tested against, and what shifted. Great microcopy answers reveal that you sweat the small details that drive conversion.",
+    "category": "strengths"
+  },
+  {
+    "id": 7,
+    "question": "An engineer tells you your design is technically expensive to build. Walk me through that conversation.",
+    "tip": "Show collaboration, not combat — this is the core 'negotiating trade-offs for the users' skill. Talk about pairing early on feasibility, knowing enough of the technical constraints to propose alternatives, and trading polish for the thing that matters most. Bonus: name a specific responsive trade-off, like how a 3-column desktop grid stacks into 1-column mobile.",
+    "category": "leadership"
+  },
+  {
+    "id": 8,
+    "question": "How do you sell a design vision to stakeholders who don't speak 'design'?",
+    "tip": "Storytelling. Show how you frame the USER problem first using THEIR language — sales pipeline, support tickets, conversion rate, churn — then position the design as the answer. The best UXers don't say 'I designed this'; they say 'here's the user's frustration, and here's how we remove it.'",
+    "category": "leadership"
+  },
+  {
+    "id": 9,
+    "question": "Tell me about a time you pushed back on the brief because you didn't think it was the right problem to solve.",
+    "tip": "This is critical thinking in action. The exact frame: 'Is this the right problem to solve?' Walk through how you reframed the question, what evidence you used (research data, heuristic eval, user journey friction), and how you brought the team along instead of bulldozing them.",
+    "category": "leadership"
+  },
+  {
+    "id": 10,
+    "question": "Describe a usability test result that proved one of your assumptions wrong. What did you do?",
+    "tip": "Honest answers win. Name the assumption, name what users actually did (task success rate, error patterns, observed hesitation, time on task), and the change you made. Show that data beats ego — that's what validation testing is for. The goal is to catch the problem before developers build the wrong thing.",
+    "category": "failure"
+  },
+  {
+    "id": 11,
+    "question": "Run a heuristic evaluation on a recent app you've used. What's broken, and which of Nielsen's heuristics does it violate?",
+    "tip": "Pick something real and audit it live. Lean on the heuristics by name: visibility of system status (loading state confusion), match between system and real world (jargon over user language), user control and freedom (no escape hatch), consistency and standards, error prevention, aesthetic and minimalist design. This question tests whether you've internalized the heuristics or just memorized them.",
+    "category": "failure"
+  },
+  {
+    "id": 12,
+    "question": "The UX field changes fast. How do you stay sharp?",
+    "tip": "Specifics beat platitudes. Name people you follow on LinkedIn or Medium, newsletters you read, Figma plugins you've tried this month, design systems you've been auditing, books that changed your thinking. 'I read a lot' lands flat. 'I just finished {specific book} and run Saturday heuristic audits on my favorite apps' lands hard.",
+    "category": "motivation"
+  },
+  {
+    "id": 13,
+    "question": "Where do you want to be in five years — and what kind of UX problem do you most want to be solving?",
+    "tip": "Pick a domain (accessibility, AI surfaces, complex internal tools, 0→1 products, healthcare) and a kind of impact. Vague answers signal drift; specific ones signal intention. UX is a strategic practice — show you have a strategy for your own career too.",
+    "category": "motivation"
+  },
+  {
+    "id": 14,
+    "question": "Walk me through how you collaborate with engineers and PMs from kickoff to ship.",
+    "tip": "Show that you embed early, not hand off late. Specifics: shared Figma files with developer mode on, weekly design-eng syncs, prototype reviews before specs lock, user journey maps that include the dev-cost column. Multidisciplinary teamwork is the heart of the 'collaboration & negotiation' skill — make it concrete.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 15,
+    "question": "What does a great design critique look like to you — both giving and receiving?",
+    "tip": "Separate the work from the worker. Mention specific habits: leading with intent ('here's the problem I'm solving'), asking before assuming, surfacing constraints, prioritizing the most impactful feedback first. Critique culture is one of the strongest signals of design team health — show you'd raise the bar, not just survive it.",
+    "category": "culture-fit"
+  }
+]
